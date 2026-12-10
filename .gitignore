@@ -1,0 +1,25 @@
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local configuration and secrets
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+
+# Power BI local cache (report and semantic model sources stay tracked)
+.pbi/
+*.pbix
+*.pbit
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
