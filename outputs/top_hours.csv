@@ -1,0 +1,7 @@
+day_type,rank_in_day_type,hour_of_day,observed_hours,avg_trips,registered_share_pct
+Working day,1,17,499,525.3,89.2
+Working day,2,18,498,492.2,89.8
+Working day,3,8,496,477.0,95.3
+Non-working day,1,13,231,372.7,63.4
+Non-working day,2,12,231,366.3,65.5
+Non-working day,3,14,231,364.6,61.7
